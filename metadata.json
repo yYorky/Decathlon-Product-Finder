@@ -1,0 +1,5 @@
+{
+  "name": "Decathlon Product Finder",
+  "description": "An application that identifies products from an uploaded or pasted image using a vision model and Google Search, then recommends the top 3 most similar items available from Decathlon.sg with detailed information.",
+  "requestFramePermissions": []
+}
